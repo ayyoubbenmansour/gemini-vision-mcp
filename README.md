@@ -19,12 +19,12 @@ An MCP (Model Context Protocol) server that uses Google's Gemini API to reason o
 1. Go to [https://aistudio.google.com/apikey](https://aistudio.google.com/apikey)
 2. Sign in with your Google account
 3. Click **"Create API Key"**
-4. Copy the key (starts with `AIza...`)
+4. Copy the key 
 
 ## Step 2 — Clone & Install
 
 ```bash
-git clone https://github.com/<YOUR_USERNAME>/gemini-vision-mcp.git
+git clone https://github.com/ayyoubbenmansour/gemini-vision-mcp.git
 cd gemini-vision-mcp
 npm install
 ```
@@ -48,7 +48,7 @@ This compiles TypeScript from `src/` into `dist/`.
 Set them in your shell:
 
 ```bash
-export GEMINI_API_KEY="AIza..."
+export GEMINI_API_KEY="..."
 ```
 
 Or add them to your VS Code MCP settings (see Step 6).
@@ -74,19 +74,11 @@ Add this to your `.vscode/mcp.json` or user `settings.json`:
       "command": "node",
       "args": ["/absolute/path/to/gemini-vision-mcp/dist/index.js"],
       "env": {
-        "GEMINI_API_KEY": "AIza..."
+        "GEMINI_API_KEY": "..."
       }
     }
   }
 }
 ```
 
-## Development
 
-```bash
-npm run dev   # runs with ts-node (no build step)
-```
-
-## Security
-
-Never commit your API key. Use environment variables or a `.env` file (add `.env` to `.gitignore`).
