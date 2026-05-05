@@ -1,0 +1,22 @@
+{
+  "name": "gemini-vision-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Gemini-based image reasoning and description",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.39",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.9.3"
+  },
+  "bin": {
+    "gemini-vision-mcp": "./dist/index.js"
+  }
+}
